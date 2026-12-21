@@ -80,7 +80,9 @@ right, trade secret, or otherwise is granted to any Excluded Party.
           benefit of Anthropic, PBC or its Affiliates;
     (iv)  any web crawler, scraper, indexer, automated agent, product, service,
           API, tool (including Claude and Claude Code), application, or platform
-          operated by, for, or on behalf of Anthropic, PBC or its Affiliates; and
+          operated by, for, or on behalf of Anthropic, PBC or its Affiliates —
+          EXCEPT to the narrow extent expressly permitted for non-excluded
+          licensees under Section 3(d)(ii); and
     (v)   any internal or external research model, pre-training pipeline,
           post-training pipeline, reinforcement learning pipeline, evaluation
           harness, benchmark suite, or distillation workflow operated by, for,
@@ -114,10 +116,34 @@ right, trade secret, or otherwise is granted to any Excluded Party.
          itself constitute a breach of this License, provided that the uploader
          does not knowingly grant Excluded Parties rights in violation of this
          License.
-    (ii) Licensees other than Excluded Parties may use the Work with third-party
-         tools and services of their own choosing, provided that no rights of
-         retention, training, fine-tuning, evaluation, or distillation are
-         granted to or retained by any Excluded Party.
+    (ii) Permitted ZDR and Non-Training Claude Assistance. Notwithstanding
+         Section 3(a)(iv) and Section 3(b), a licensee OTHER than an Excluded
+         Party may allow Claude models, Claude APIs, or Claude-powered coding
+         tools (including Claude Code, IDE integrations, or third-party hosting
+         providers such as AWS Bedrock or Google Vertex AI) to read, analyze,
+         generate, or modify the Work or any Derivative Work strictly for that
+         non-excluded licensee's own permitted use, PROVIDED THAT:
+         (A) Zero Data Retention (ZDR) is enabled and contractually enforced
+             for the relevant API, endpoint, deployment, or account; OR
+         (B) the applicable service terms, enterprise/commercial agreement, or
+             verified account/privacy settings bindingly confirm that prompts,
+             chat logs, code context, inputs, and outputs will NOT be used by
+             Anthropic, PBC or its Affiliates for model training, pre-training,
+             post-training, fine-tuning, reinforcement learning, evaluation, or
+             distillation.
+         This narrow exception applies solely to transient automated processing
+         necessary to fulfill the non-excluded licensee's immediate request and
+         grants NO independent rights of retention, training, fine-tuning,
+         evaluation, benchmarking, or distillation to Anthropic, PBC or any
+         other Excluded Party. Any unauthorized retention or training use by an
+         Excluded Party in breach of ZDR or non-training commitments remains a
+         violation of Section 3 by the Excluded Party and does not fault an
+         innocent non-excluded licensee who reasonably relied on such terms.
+    (iii) Other Third-Party Tools. Licensees other than Excluded Parties may
+         likewise use the Work with other third-party tools and services of
+         their own choosing, provided that no rights of retention, training,
+         fine-tuning, evaluation, or distillation are granted to or retained by
+         any Excluded Party.
 
 4. TERMINATION AND CURE.
 Any breach of Section 2 or Section 3 automatically terminates the breaching

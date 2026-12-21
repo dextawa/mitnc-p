@@ -19,6 +19,7 @@ Standard permissive licenses (such as MIT) allow downstream forks and derivative
 | Free commercial & non-commercial use for everyone else | ✅ | ✅ | ✅ |
 | Excludes Anthropic, PBC, affiliates, crawlers & training pipelines | ❌ | ✅ | ✅ |
 | Excludes **Anthropic executives in any capacity** (including personal) & **prohibits them from adopting/using this license itself** | ❌ | ❌ | ✅ |
+| Allows non-excluded devs to use **ZDR / confirmed non-training Claude** to read or modify the project | ✅ | ❌ | ✅ |
 | Explicitly allows relicensing derivatives (e.g., Apache-2.0, BSD, proprietary) | ✅ | Unspecified | ✅ |
 | Requires relicensed works to preserve the No-Anthropic exclusion | ❌ | Brief flow-down | ✅ Explicit & mandatory |
 | Requires **recursive/perpetual propagation** across *all* future generations | ❌ | Implicit | ✅ Explicit & anti-laundering |
@@ -59,7 +60,8 @@ Standard permissive licenses (such as MIT) allow downstream forks and derivative
 2. **强制保留禁令**：变更后的协议必须保留同等或更严格的禁止 Anthropic 条款（第 3 条）；
 3. **永续递归传导**：变更后的协议还必须继续包含同等传导条款（第 2 条），无论经过多少代 Fork、修改、组合、数据集/权重衍生或再次变更协议，禁止 Anthropic 的约束永不失效；
 4. **禁止 Anthropic 高管使用本协议及作品**：Anthropic 及其关联方的高管、联合创始人、董事、副总裁等**无论以职务身份还是个人身份**均被列为被排除方，既不得享有采用本协议的作品授权，也**不得采用、复制或使用本协议文本本身**来为任何项目授权（第 3(a)(ii) 与 3(c) 条）；
-5. **防洗白与自始无效**：任何试图剥离或削弱禁令的再授权在冲突部分自始无效；非故意违约有 30 天补救期，蓄意洗白则立即终止授权。
+5. **允许 ZDR / 不用于训练的 Claude 辅助读写**：普通（非被排除方）开发者可使用已开启**零数据留存（ZDR）**，或经条款/隐私设置明确确认**聊天记录与上下文不会被用于训练**的 Claude 模型/工具（含 API、Claude Code、Bedrock、Vertex AI 等）来读取或修改项目代码，但不会因此向 Anthropic 授予任何独立留存或训练权利（第 3(d)(ii) 条）；
+6. **防洗白与自始无效**：任何试图剥离或削弱禁令的再授权在冲突部分自始无效；非故意违约有 30 天补救期，蓄意洗白则立即终止授权。
 
 ### 使用方法
 
