@@ -69,27 +69,46 @@ right, trade secret, or otherwise is granted to any Excluded Party.
           means ownership of more than 50% of voting securities or economic
           interest, or the direct or indirect power to direct management or
           policies);
-    (ii)  any officer, director, employee, contractor, vendor, data broker, or
-          agent when acting for, on behalf of, at the direction of, or for the
-          primary benefit of Anthropic, PBC or its Affiliates;
-    (iii) any web crawler, scraper, indexer, automated agent, product, service,
+    (ii)  any executive, corporate officer (including CEO, President, CTO, CFO,
+          COO, Chief Scientist, General Counsel, or equivalent), co-founder,
+          director, board member, or vice president of Anthropic, PBC or its
+          Affiliates, in ANY capacity whatsoever (including in their personal,
+          private, or individual capacity, whether or not acting on behalf of
+          Anthropic, PBC or its Affiliates);
+    (iii) any other employee, contractor, vendor, data broker, or agent when
+          acting for, on behalf of, at the direction of, or for the primary
+          benefit of Anthropic, PBC or its Affiliates;
+    (iv)  any web crawler, scraper, indexer, automated agent, product, service,
           API, tool (including Claude and Claude Code), application, or platform
           operated by, for, or on behalf of Anthropic, PBC or its Affiliates; and
-    (iv)  any internal or external research model, pre-training pipeline,
+    (v)   any internal or external research model, pre-training pipeline,
           post-training pipeline, reinforcement learning pipeline, evaluation
           harness, benchmark suite, or distillation workflow operated by, for,
           or on behalf of Anthropic, PBC or its Affiliates.
 
-(b) Excluded Uses. Without limiting the generality of the foregoing, all
-    exclusive rights under copyright and applicable laws — including accessing,
-    copying, crawling, scraping, indexing, ingesting, pre-training,
+(b) Excluded Uses of the Work. Without limiting the generality of the foregoing,
+    all exclusive rights under copyright and applicable laws — including
+    accessing, copying, crawling, scraping, indexing, ingesting, pre-training,
     post-training, fine-tuning, reinforcing, distilling, evaluating,
     benchmarking, synthesizing data from, modifying, distributing, or otherwise
     using the Work or any Derivative Work in any form or medium, directly or
     indirectly — are expressly reserved against all Excluded Parties for any
     purpose whatsoever.
 
-(c) Non-Excluded Users and Ecosystem Safeguards.
+(c) Prohibition on Using or Adopting This License. Any person or entity OTHER
+    than an Excluded Party is permitted to copy, adopt, and apply this License
+    text to their own works. However, NO Excluded Party — expressly including
+    Anthropic, PBC, its Affiliates, and any executive, corporate officer,
+    co-founder, director, board member, or vice president of Anthropic, PBC or
+    its Affiliates (in any capacity, including personal or individual capacity)
+    — is granted any right to copy, reproduce, adopt, apply, publish, modify,
+    distribute, or otherwise use this License or its text (in whole or in part,
+    directly or indirectly) to license any software, project, dataset, model,
+    document, or other work, or for any other purpose whatsoever. All copyright
+    and other rights in the text of this License itself are expressly reserved
+    against all Excluded Parties.
+
+(d) Non-Excluded Users and Ecosystem Safeguards.
     (i)  Hosting, mirroring, or publishing the Work or a Derivative Work on a
          public code repository, package registry, or website does not by
          itself constitute a breach of this License, provided that the uploader
